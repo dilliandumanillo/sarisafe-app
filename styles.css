@@ -514,48 +514,105 @@ dialog.alert{
       margin:4px 0 8px;
 }
 
+.priv-doc ul{
+      argin:4px 0 10px;
+      padding-left:20px;
+}
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-.priv-doc ul{margin:4px 0 10px;padding-left:20px}
-.priv-doc li{margin-bottom:4px}
+.priv-doc li{
+      margin-bottom:4px;
+}
 
 /* Owner PIN screen */
-dialog.pin{max-width:340px;text-align:center;padding:24px 20px}
-.pinbox h3{margin:4px 0 0}.lock{font-size:1.8rem}
-.dots{display:flex;justify-content:center;gap:16px;margin:16px 0 6px}
-.dots i{width:16px;height:16px;border-radius:50%;border:2px solid var(--blue);transition:background .12s,transform .12s}
-.dots i.on{background:var(--blue);transform:scale(1.15)}
-.dots.bad{animation:shake .4s}.dots.bad i{border-color:var(--red);background:var(--red)}
-.pinErr{min-height:1.3em;color:var(--red);font-size:.88rem;margin:0 0 8px}
-.pad{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.pad button{height:58px;border:0;border-radius:16px;background:#eef5ff;color:var(--ink);font:inherit;font-size:1.4rem;font-weight:700;cursor:pointer;transition:transform .08s,background .1s}
-.pad button:active{transform:scale(.92);background:#cfe3ff}
-.pad .x{background:none;font-size:.95rem;color:var(--mut);font-weight:600}
-@keyframes shake{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
-@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition:none!important}}
+dialog.pin{
+      max-width:340px;
+      text-align:center;
+      padding:24px 20px;
+}
+
+.pinbox h3{
+      margin:4px 0 0;
+}
+
+.lock{
+      font-size:1.8rem;
+}
+
+.dots{
+      display:flex;
+      justify-content:center;
+      gap:16px;
+      margin:16px 0 6px;
+}
+
+.dots i{
+      width:16px;
+      height:16px;
+      border-radius:50%;
+      border:2px solid var(--blue);
+      transition:background .12s,transform .12s;
+}
+
+
+.dots i.on{
+      background:var(--blue);
+      transform:scale(1.15);
+}
+
+.dots.bad{
+      animation:shake .4s;
+}
+
+.dots.bad i{
+      border-color:var(--red);
+      background:var(--red);
+}
+
+.pinErr{
+      min-height:1.3em;
+      color:var(--red);
+      font-size:.88rem;
+      margin:0 0 8px;
+}
+
+
+.pad{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:10px;
+}
+
+.pad button{
+      height:58px;
+      border:0;
+      border-radius:16px;
+      background:#eef5ff;
+      color:var(--ink);
+      font:inherit;
+      font-size:1.4rem;
+      font-weight:700;
+      cursor:pointer;
+      transition:transform .08s,background .1s;
+}
+
+.pad button:active{transform:scale(.92);
+                   background:#cfe3ff;
+                  }
+
+.pad .x{
+      background:none;
+      font-size:.95rem;
+      color:var(--mut);
+      font-weight:600;
+}
+
+@keyframes shake{
+      20%,60%{transform:translateX(-8px);
+             }
+      40%,80%{transform:translateX(8px);                                           }
+}
+@media(prefers-reduced-motion:reduce){
+      *{animation-duration:.01ms!important;transition:none!important}}
 
 /* ==========================================================================
    POS TRANSACTION LOG HEADER BANNER
@@ -598,16 +655,62 @@ dialog.pin{max-width:340px;text-align:center;padding:24px 20px}
   box-shadow: 0 2px 8px #0002;
 }
 /* Transaction history grouped by day */
-.day{border:1px solid var(--line);border-radius:14px;margin:10px 0;background:#fff;overflow:hidden}
-.day>summary{cursor:pointer;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:12px 14px;background:#eef5ff;font-weight:700;list-style:none}
+.day{
+      border:1px solid var(--line);
+      border-radius:14px;
+      margin:10px 0;
+      background:#fff;
+      overflow:hidden;
+}
+
+.day>summary{
+      cursor:pointer;
+      display:flex;
+      justify-content:space-between;
+      gap:8px;
+      flex-wrap:wrap;
+      padding:12px 14px;
+      background:#eef5ff;
+      font-weight:700;
+      list-style:none;
+}
+
 .day>summary::-webkit-details-marker{display:none}
-.day>summary::before{content:"▸";margin-right:6px;color:var(--blue)}
-.day[open]>summary::before{content:"▾"}
-.dc{color:var(--blue2);font-size:.88rem}
-.day .kpi{padding:10px 12px 0;grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}
-.day .dev{padding:0 14px;font-size:.85rem;color:var(--mut)}
-.day .tw{padding:0 8px 8px}
-.ts{white-space:nowrap}
+
+.day>summary::before{
+      content:"▸";
+      margin-right:6px;
+      color:var(--blue);
+}
+
+.day[open]>summary::before{
+      content:"▾";
+}
+
+.dc{
+      color:var(--blue2);
+      font-size:.88rem;
+}
+
+.day .kpi{
+      padding:10px 12px 0;
+      grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+}
+
+.day .dev{
+      padding:0 14px;
+      font-size:.85rem;
+      color:var(--mut);
+}
+
+.day .tw{
+      padding:0 8px 8px;
+}
+
+.ts{
+      white-space:nowrap;
+}
+
 
 /* ==========================================================================
    AUTO-POPUP TRANSACTION RECEIPT (BOLD & CRISP BORDERS)
@@ -770,8 +873,17 @@ dialog:has(.rcpt-body) .btns {
 }
 
 /* Pending queue & Log filter pills */
-.pend-card{border-left:4px solid #f59e0b;background:#fffbeb}
-.pend-badge{background:#f59e0b;color:#fff;margin-left:6px}
+.pend-card{
+      border-left:4px solid #f59e0b;
+      background:#fffbeb;
+}
+
+.pend-badge{
+      background:#f59e0b;
+      color:#fff;
+      margin-left:6px;
+}
+
 #stTabs button.on{background:#007cff;color:#fff;border-color:#007cff}
 
 /* ==========================================================================
