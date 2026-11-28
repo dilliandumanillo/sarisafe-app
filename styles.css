@@ -298,13 +298,21 @@ dialog:has(.rcpt-body) {
   font-weight: 700;
 }
 
-/* Highlight the Total Row (6th row in your screenshot) */
-.rcpt-row:nth-child(6) {
-  background: #eef5ff;
-  margin: 2px -8px;
-  padding: 8px 8px;
-  border-radius: 8px;
-  border-bottom: 1.5px solid #93c5fd;
+/* Hide the print-only receipt container on screen */
+#printArea {
+  display: none;
+}
+
+@media print {
+  body > *:not(#printArea) {
+    display: none !important;
+  }
+  #printArea {
+    display: block !important;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    color: #000;
+  }
 }
 
 .rcpt-row:nth-child(6) span:first-child {
